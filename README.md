@@ -1,7 +1,7 @@
 Hi 👋 My name is John Cooke (aka @Cookiesworld)
 ===============================================
-Software developer 
-------------------  
+Senior Software Engineer | .NET, Azure, React
+---------------------------------------------  
 I’ve been coding since growing up in the 8-bit era though I’ve long forgotten most of what I knew in BASIC. These days working as a software developer in .NET C#  
 
 * 🌍  I'm based in Manchester, UK
